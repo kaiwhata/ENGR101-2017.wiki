@@ -1,7 +1,7 @@
 **WATCH POLARITY! TTHE WRONG CONNECTION CAN LEAD TO PERMANENT BOARD DAMAGE.**
 **IT IS STRONGLY RECOMMENDED THAT YOU MAKE ALL THE CONNECTIONS BEFORE SWITCHING THE POWER ON AND VISUALLY EQUIPMENT BEFORE APPLYING THE POWER.** 
 Check that no wires are shorting, there are no loose bolts or nuts touching "live" electronic parts, etc.
-
+![ENGR101 RPi Roboshield](https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/RPI_shield.pdf)
 The Rpi RoboShield provides following services:
 * **Power:** Powering hardware from the battery or fixed power supply with "hot-swap" capabilities. There are 2 power inputs each with the switch. Power supply or battery can be connected to either of them. Hardware can be powered by either or both of them. We recomend that you power robot from battery only when it is moving. Then take robot to the fixed power supply, plug power wires in, move switch to ON position, move battery switch to OFF position. RPi should continue running without interruption (hot-swap). This way you can extend battery life.	
 * **Connecting motors:** Motors should be connected to 2 pairs of terminal blocks as shown above. See below for motor control library functions. There are 2 LEDs for each motor, red and green, indicating polarity of the voltage applied to the motors (i.e. direction of rotation).
