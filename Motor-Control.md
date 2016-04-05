@@ -7,7 +7,7 @@
 ```C
 # include <stdio.h>
 # include <time.h>
-\\ these load specific methods from the ENGR101 library
+//these load specific methods from the ENGR101 library
 extern "C" int init();
 extern "C" int Sleep( int sec , int usec );
 extern "C" int set_motor( int motor , int dir , int speed );
