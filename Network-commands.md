@@ -1,0 +1,35 @@
+#Connecting to a server and receiving server messages with RPi
+
+##connect_to_server()
+`int connect\_to\_server( char server\_addr[15],int port)`
+
+##send_to_server()
+`int send\_to\_server(char message[24])`
+
+##receive_from_server()
+`int receive\_from\_server(char message[24])`
+
+##Example usage
+```C
+# include <stdio.h>
+# include <time.h>
+
+extern "C" int init();
+extern "C" int connect_to_server( char server_addr[15],int port);
+extern "C" int send_to_server(char message[24]);
+extern "C" int receive_from_server(char message[24]);
+
+int main (){
+   // This sets up the RPi hardware and ensures
+   // everything is working correctly
+   init();
+   //connects to server with the ip address 192.168.1.2
+   connect_to_server(192.168.1.2, 22);
+   //sends a message to the connected server
+   send_to_server("Hello server");
+   //receives message from the connected server
+   char message[24];
+   message = receive_from_server(char message[24]); //this line looks buggy, is it right?
+
+return 0;}
+```
