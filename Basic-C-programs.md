@@ -3,10 +3,10 @@
 ##Minimum C Program
 
 ```C
-# include <stdio .h>
+# include <stdio.h>
 
 int main (){
-   printf (" Hello Student ");
+   printf ("Hello Student");
    return 0; // This is a comment
 }
 ```
