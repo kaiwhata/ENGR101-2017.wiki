@@ -1,13 +1,13 @@
 #Connecting to a server and receiving server messages with RPi
 
 ##connect_to_server()
-`int connect\_to\_server( char server\_addr[15],int port)`
+`int connect_to_server( char server_addr[15],int port)`
 
 ##send_to_server()
-`int send\_to\_server(char message[24])`
+`int send_to_server(char message[24])`
 
 ##receive_from_server()
-`int receive\_from\_server(char message[24])`
+`int receive_from_server(char message[24])`
 
 ##Example usage
 ```C
@@ -29,7 +29,7 @@ int main (){
    send_to_server("Hello server");
    //receives message from the connected server
    char message[24];
-   message = receive_from_server(char message[24]); //this line looks buggy, is it right?
+   message = receive_from_server("my-password"); //this line looks buggy, is it right?
 
 return 0;}
 ```
