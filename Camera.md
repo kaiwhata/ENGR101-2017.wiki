@@ -1,6 +1,10 @@
 #Getting Camera Data from the RPi
 
-Raspberry Pi is equipped with camera. Quick way to check that camera is functioning is to open Command Line Interface and type `raspivid -o`. If camera is working image will be displayed for short period of time. Library software uses camera with fixed resolution 320x240 pixels.
+RPI is equipped with the camera. Field of view of the camera is 55 degrees. Framerate can achieve 80 frames per second. Image from the cameras should be processed by your program to guide the robot through the testing ground. You should choose height and angle of the camera carefully so that robot is seeing where it is going. It is likely to take many attempts to find optimum camera position. You can design camera mount which allows easy camera adjustment.
+
+Quick way to check that camera is functioning is to open Command Line Interface and type `raspivid -o`. If camera is working image will be displayed for short period of time. 
+
+Library software uses camera with fixed resolution 320x240 pixels.
 
 ##get_pixel()
 
