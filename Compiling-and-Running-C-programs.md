@@ -1,7 +1,10 @@
 #Compiling C programs 
-
+C is a language that can work with numbers in binary format and perform other low-level machine code commands, unlike some other high level languages (e.g. Java or Python). You will use C for much of your work in ENGR101 and it features heavily in the core code for many operating systems (most notably Linux). C is a complied language (like java) so we will initially use an IDE, Code::Blocks, to make the compilation and execution of your code simpler. Launch Code::Blocks from your ECS machine (under the `Development' heading in the Start Menu). 
 
 ##Using Code::Blocks
+We have provided a C library for you to use to interface with the ADC on the RPi. It is called LibE101.so and an up to date version can be downloaded from this repository [here](http://github.com/kaiwhata/ENGR101-2016/blob/master/libE101.so). To load an external library for use with C you need to locate a .so (Shared Object) file. Right click on your project name in Code::Blocks (the file with the coloured square icon) and choose `build options'. Then select the `Linker Settings' tab, click the `Add' button and choose the LibE101.so file from where you downloaded it to. 
+
+Once you have a C program in a Code::Blocks page, save it with the title my_scriptname.cpp and click the green arrow +yellow gear in the toolbar to compile and then execute your code.  
 
 ##Using the command line (like a BOSS)
 
