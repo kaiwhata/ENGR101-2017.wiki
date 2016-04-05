@@ -12,9 +12,14 @@ We recommend you use command line to compile your program. This way you can modi
 
 To compile the program with a C library use:
 ```bash
-sudo gcc -L/usr/lib -o lt lt.cpp -lE101
+sudo gcc -L/usr/lib -o output input.cpp -lE101
 ```
 For this to work a copy of LibE101.so must be in `/usr/lib/`. You can use the `git clone` command to clone a copy of it to your RPi is your LibE101.so is missing or outdated.
 
 For the command above the **-L** option specifies the location of the library and the **-l** option specifies the library name. The **-Wall** option can be added to show all warnings during compilation.
 
+##Using a makefile
+Amazingly we don't like typing the commands above - there are lot of finnicky things that are easy to get wrong. So we (being the lovely people we are) have made it so that to run your code on the RPis you can also just type `make` into the command line (when in the same directory as the input.cpp file) and it will run the above command for you.
+For this to work you will need a **makefile** which you can find [here](http://github.com/kaiwhata/ENGR101-2016/blob/master/makefile). Simply download it to the same directory as your input.cpp file before running your make command.
+
+Once your `make` command has completed, you can then run the program by typing `./output`. You can ask a demonstrator why this works or you will learn it when you take NWEN241 (Hint: it's called a makefile and if you're curious you can browse it's contents on this repository)
