@@ -1,10 +1,14 @@
 #Controlling the Digital Pins of the RPi
 
 ##write_digital()
-`write_digital( int chan , char level )` - if digital channel is used in output mode sets voltage of corresponding pin. \textbf{level=1} sets output voltage to 5 V. \textbf{level=0} set voltage to 0 V.
+`write_digital( int chan , char level )` - if digital channel is used in output mode sets voltage of corresponding pin. **level=1** sets output voltage to 5V. **level=0** set voltage to 0V.
 
 ##select_IO()
-      \item \textbf{int select\_IO(int chan, int direct)} - selects if digital pin is used as input or output. There are 8 input/output digital channels on PCB labeled D0..D7. \textbf{direct=0} sets channel as an output (0 looks like O -short for output). 
+`int select_IO(int chan, int direct)` - selects if digital pin is used as input or output. There are 8 input/output digital channels on PCB labelled **D0, D1, ... D7**. 
+
+**direct=0** sets channel as an output (0 looks like O which is short for output). 
+
+**direct=1** sets channel as an input (1 looks like i which is short for input). 
 
 ##Example Usage
 ```C
