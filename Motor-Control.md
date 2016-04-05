@@ -4,6 +4,7 @@
 `set_motor( int motor , int dir , int speed )` - Sets the motor connected to pin `motor` to rotate in one direction at MAX speed . `dir` changes the direction of motor movement (can take either 1 or 2). `speed` can takes values from 0-255 and controls the speed of rotation of the motor.
 
 ##Example Usage
+```C
 # include <stdio.h>
 # include <time.h>
 \\ these load specific methods from the ENGR101 library
@@ -23,3 +24,4 @@ int main (){
    set_motor(1, 2, 127);
    Sleep(0 ,500000);
 return 0;}
+```
