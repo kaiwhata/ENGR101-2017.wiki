@@ -8,7 +8,7 @@
 **direct=1** sets channel as an input (1 looks like i which is short for input). 
 
 ##read_digital()
-`int read\_digital(int chan)` - if digital channel is in input mode returns voltage level applied to the channel: 0 if 0 V is applied; 1 if 5 V is applied.
+`int read_digital(int chan)` - if digital channel is in input mode returns voltage level applied to the channel: 0 if 0 V is applied; 1 if 5 V is applied.
 
 ##Example usage
 ```C
