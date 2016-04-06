@@ -52,7 +52,7 @@ int main(){
        //Take picture with camera
        take_picture()
        //get pixel "whiteness" from centre of image (160x120)
-       c = char get_pixel(160,120,3);
+       c = get_pixel(160,120,3);
        //Prints read pixel value 
        printf("%d\n",c); 
        //Waits for 0.5 seconds (500000 microseconds)
