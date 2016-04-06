@@ -7,10 +7,10 @@ Quick way to check that camera is functioning is to open Command Line Interface 
 Library software uses camera with fixed resolution 320x240 pixels.
 
 ##take_picture()
-`int take\_picture()` - reads current image from the camera. Stores the image in memory.
+`int take_picture()` - reads current image from the camera. Stores the image in memory.
 
 ##get_pixel()
-`char get\_pixel(int row,int col,int color )` - returns colour value for the pixel. If **colour** equals 0 then red component is returned; 1 - green component; 2 - blue component. Value of colour components are char type (0-255). If **colour** equals 3 then "whiteness" (proper term is luminosity) of the pixel is returned: $(red+green+blue)/3$. You can recall that when all three colour components equal 0 then pixel is perfect black. If all components equal 255 the pixel is perfect white.
+`char get_pixel(int row,int col,int color )` - returns colour value for the pixel. If **colour** equals 0 then red component is returned; 1 - green component; 2 - blue component. Value of colour components are char type (0-255). If **colour** equals 3 then "whiteness" (proper term is luminosity) of the pixel is returned: $(red+green+blue)/3$. You can recall that when all three colour components equal 0 then pixel is perfect black. If all components equal 255 the pixel is perfect white.
 
     	**Note:** Lightning conditions are not perfect neither are colours you are working with. Some experimenting is needed to create robust algorithm which can distinguish colours.
 
@@ -34,5 +34,29 @@ Library software uses camera with fixed resolution 320x240 pixels.
 
 ##Example Usage
 ```C
+#include <stdio.h>
+#include <time.h>
 
+\\these load specific methods from the ENGR101 library
+extern "C" int init(int d_lev);
+extern "C" int take_picture();
+extern "C" char get_pixel(int row,int col,int colour);
+extern "C" int Sleep(int sec, int usec);
+
+int main(){
+    //This sets up the RPi hardware and ensures 
+    //everything is working correctly
+    init(0);
+    char c;
+    while(true){
+       //Take picture with camera
+       take_picture()
+       //get pixel "whiteness" from centre of image (160x120)
+       c = char get_pixel(160,120,3);
+       //Prints read pixel value 
+       printf("%d\n",c); 
+       //Waits for 0.5 seconds (500000 microseconds)
+       Sleep(0,500000);
+       } 
+return 0;}
 ```
