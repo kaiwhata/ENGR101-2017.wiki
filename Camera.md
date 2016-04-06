@@ -21,16 +21,16 @@ Library software uses camera with fixed resolution 320x240 pixels.
 `int display_picture(int delay_sec,int delay_usec)` - displays still picture on the screen for specified time. Latest image obtained with **get_picture()** will be displayed.
 
 ##save_picture()
-`int save\_picture(char filename[5])` - saves picture as bitmap (ppm format) into the file with name specified; **.ppm** is added to file name.
+`int save_picture(char filename[5])` - saves picture as bitmap (ppm format) into the file with name specified; **.ppm** is added to file name.
 
-##open_screen\_stream()
-`int open\_screen\_stream()` - opens area on the screen in which video output of the camera will be directed. 
+##open_screen_stream()
+`int open_screen_stream()` - opens area on the screen in which video output of the camera will be directed. 
 
 ##update_screen()
-`int update_screen()` - updates video output area of the screen. Uses last picture taken. You still should use **int take\_picture()** to obtain the picture.
+`int update_screen()` - updates video output area of the screen. Uses last picture taken. You still should use **int take_picture()** to obtain the picture.
 
 ##close_screen_stream()
-`int close\_screen\_stream()` - stops directing camera output to the area of the screen. Does not re-draw the screen area.
+`int close_screen_stream()` - stops directing camera output to the area of the screen. Does not re-draw the screen area.
 
 ##Example Usage
 ```C
