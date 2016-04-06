@@ -12,5 +12,21 @@
 [RPi Roboshield](https://github.com/kaiwhata/ENGR101-2016/wiki/RPi-Roboshield)
 
 #Completion
+[CAD (Computer Aided Design)](https://github.com/kaiwhata/ENGR101-2016/wiki/CAD-(Computer-Aided-Design))
+
+[Camera](https://github.com/kaiwhata/ENGR101-2016/wiki/Camera)
+
+[Command Line Basics](https://github.com/kaiwhata/ENGR101-2016/wiki/Command-Line-basics)
+
+[Digital pin control with the Rpi](https://github.com/kaiwhata/ENGR101-2016/wiki/Digital-pin-control-with-the-Rpi)
+
+[Network commands](https://github.com/kaiwhata/ENGR101-2016/wiki/Network-commands)
+
+[Wireless control of the RPi (SSH)](https://github.com/kaiwhata/ENGR101-2016/wiki/Wireless-control-of-the-RPi-(SSH))
 
 #Challenge
+[Arrays in C](https://github.com/kaiwhata/ENGR101-2016/wiki/Arrays-in-C)
+
+[Digital sensors and getting data from them](https://github.com/kaiwhata/ENGR101-2016/wiki/Digital-sensors-and-getting-data-from-them)
+
+[PWM (Pulse Width Modulation)](https://github.com/kaiwhata/ENGR101-2016/wiki/PWM-(Pulse-Width-Modulation))
