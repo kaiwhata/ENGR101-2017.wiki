@@ -3,18 +3,18 @@ Report writing is about communication. Hopefully, these hints and tips will prov
 
 ##Format and Structure
 A standard sequence of sections is as follows:
-* Title Page
-* Abstract
-* Introduction
-* Background
-* Method
-* Results
-* Discussion
-* Conclusions
-* future work
-* acknowledgements
-* References
-* appendices
+* Title Page
+* Abstract
+* Introduction
+* Background
+* Method
+* Results
+* Discussion
+* Conclusions 
+* future work
+* acknowledgements
+* References
+* appendices
 
 **Note:** sections without capitals, i.e. future work, acknowledgements, appendices, may not be applicable to all reports. 
 
@@ -102,4 +102,4 @@ Tip 3. Write - start writing and keep writing. Whether you enjoy or hate the tas
 
 ##Summary 
 The ease of communication successfully for both the writer and reader is important. These guidelines seek to help a writer to achieve this goal, but they are not perfect, omniscient or the only method of report writing. Please
-use this and alternative guides to help scaold the writing process.
+use this and alternative guides to help scaffold the writing process.
