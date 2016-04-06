@@ -42,8 +42,14 @@ Scope, motivation, succinct method if vital, results, meaning of the results, co
 It is not a summary or a synopsis. A summary says what was done. An abstract says why it was done and what was important about it. **Hint:** throughout the report concentrate on the why, not the what. Demonstrate insight and mastery of the subject rather than repeat the story of what happened. 
 
 ###Introduction 
-Think of the introduction as a funnel. Go from a broad scope to the focus of the work. This assists in leading the reader to a clear picture of the work. The introduction can be also a standard sequence of sub-sections: Scope -
-what is and what is not being included in the study. Motivation - problem to be solved, subject to be investigated, missing piece of theory and so forth. Not the laboratory, told to do it, gain a degree... Aim - higher level of what is to be achieved Objective - SMART outcomes that build together to meet the aim [ Specific, Measurable, Attainable, Relevant and Timely ] Anticipated Benefits - include if not covered by motivation. **Hint:** concentrate on the work itself, not the infrastructure. The readers are interested in the work, rather than the fact it was an assignment during a degree.
+Think of the introduction as a funnel. Go from a broad scope to the focus of the work. This assists in leading the reader to a clear picture of the work. The introduction can be also a standard sequence of sub-sections: 
+* Scope - what is and what is not being included in the study. 
+* Motivation - problem to be solved, subject to be investigated, missing piece of theory and so forth. Not the laboratory, told to do it, gain a degree... 
+* Aim - higher level of what is to be achieved 
+* Objective - SMART outcomes that build together to meet the aim (Specific, Measurable, Attainable, Relevant and Timely)
+* Anticipated Benefits - include if not covered by motivation. 
+
+**Hint:** concentrate on the work itself, not the infrastructure. The readers are interested in the work, rather than the fact it was an assignment during a degree.
 
 ###Background 
 This places your work in the context of previous related work. There is no need to show off the breadth and depth of your literature research if it is not relevant (unless you wish to specifically say why a standard approach is not relevant here). It can also provide instruction on the subjects that the reader needs to know in order to understand the current work. It can give contrast and alternatives to the approach being adopted, either
@@ -57,7 +63,7 @@ This is sometimes 'Results and Discussion' when the initial results motivate fur
 good agreement and both contribute to the design of controllers*. Described the important details of what occurred. 
 
 Tables are useful for summary and comparison, whilst figures display relevant trends. If comparing technique A with B, then please use mathematical significance testing, e.g. Students T-Test, to show that the results were not a 
-fluke. **Hint: good students will now be typing 'Students T-Test' into wikipedia and then following up the links**
+fluke. **Hint:** Challenge students will now be typing 'Students T-Test' into wikipedia and then following up the links
 
 Think about what you want to show. If comparing simulated/theoretical results with real life/empirical results, then plot the trends on the same axis. **Hint:** label, units, keys, captions, figure/table number, citation in text - are all necessary. Identify any anomalous results, both supporting or contradictory to your position, stating why they are interesting. Results are a statement of fact, which includes identifying any uncertainty. Consider the difference between accuracy and precision when presenting the results.
 
