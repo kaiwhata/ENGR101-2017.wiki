@@ -9,6 +9,8 @@
 
 [Motor Control](https://github.com/kaiwhata/ENGR101-2016/wiki/Motor-Control)
 
+[Report Writing Guide](https://github.com/kaiwhata/ENGR101-2016/wiki/Report-Writing-guide)
+
 [RPi Roboshield](https://github.com/kaiwhata/ENGR101-2016/wiki/RPi-Roboshield)
 
 #Completion
