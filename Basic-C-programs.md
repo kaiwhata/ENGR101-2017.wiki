@@ -26,7 +26,13 @@ int main(){
 # include <stdio.h>
 int main(){
    int number = 120;
-   printf("%d", number );
+   if (number > 100){
+      printf("high");
+      };
+   else if (number < 100){
+      printf("low");
+      };
+   else { printf("Equals 100")};
    return 0;
 }
 ```
