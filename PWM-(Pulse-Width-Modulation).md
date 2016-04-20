@@ -8,13 +8,13 @@
 # include <stdio.h>
 # include <time.h>
 \\ these load specific methods from the ENGR101 library
-extern "C" int init();
+extern "C" int init(int d_lev);
 extern "C" int Sleep( int sec , int usec );
 extern "C" int set_PWM( int chan , int value );
 int main (){
    // This sets up the RPi hardware and ensures
    // everything is working correctly
-   init();
+   init(0);
    // Writes PWM with a duty cycle of 0% to Output pin 7
    set_PWM(7 ,0);
    // Waits for 0.5 seconds (500000 microseconds )
