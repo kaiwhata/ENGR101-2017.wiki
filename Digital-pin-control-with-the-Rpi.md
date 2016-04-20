@@ -15,14 +15,14 @@
 # include <stdio.h>
 # include <time.h>
 \\ these load specific methods from the ENGR101 library
-extern "C" int init();
+extern "C" int init(int d_lev);
 extern "C" int write_digital( int chan , char level );
 extern "C" int Sleep( int sec , int usec );
 
 int main (){
    // This sets up the RPi hardware and ensures
    // everything is working correctly
-   init();
+   init(1);
    // Writes HIGH (1) to Digital Output pin 7
    write_digital (7 ,1);
    // Waits for 1.1 seconds (1100000 microseconds )
