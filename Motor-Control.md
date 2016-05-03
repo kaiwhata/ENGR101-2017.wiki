@@ -1,7 +1,7 @@
 #Controlling Motors using the Roboshield's H-bridge
 
 ##set_motor()
-`set_motor( int motor , int dir , int speed )` - Sets the motor connected to pin `motor` to rotate in one direction at MAX speed . `dir` changes the direction of motor movement (can take either 1 or 2). `speed` can takes values from 0-255 and controls the speed of rotation of the motor.
+`set_motor( int motor , int speed )` - Sets the motor connected to pin `motor` to rotate in one direction at MAX speed . `speed` can takes values from -255 - 255 and controls the direction and speed of rotation of the motor.
 
 ##Example Usage
 ```C
