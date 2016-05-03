@@ -28,23 +28,23 @@ Then remove the hash from the line (about line 21):
 
 Finally add the following to the bottom of the file
 
-`subnet 192.168.10.0 netmask 255.255.255.0 {`
+``subnet 192.168.10.0 netmask 255.255.255.0 {
 
- `range 192.168.10.10 192.168.10.20;`
+ range 192.168.10.10 192.168.10.20;
 
- `option broadcast-address 192.168.10.255;`
+ option broadcast-address 192.168.10.255;
 
- `option routers 192.168.10.1;`
+ option routers 192.168.10.1;
 
- `default-lease-time 600;`
+ default-lease-time 600;
 
- `max-lease-time 7200;`
+ max-lease-time 7200;
 
- `option domain-name "local-network";`
+ option domain-name "local-network";
 
- `option domain-name-servers 8.8.8.8, 8.8.4.4;`
+ option domain-name-servers 8.8.8.8, 8.8.4.4;
 
-`}`
+}``
 
 ##Setting network interfaces for RPi to assign IPs to
 
@@ -68,22 +68,30 @@ Open the RPi network interfaces config file:
 
 Comment out the lines that read (they direct the RPi to accept an IP address assigned by the wireless network):
 
-<iface wlan0 inet manual
+``iface wlan0 inet manual
+
 wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
-iface default inet dhcp>
+
+iface default inet dhcp``
 
 and ensure the rest of the file reads:
 
-<auto lo
+``auto lo
+
 
 iface lo inet loopback
+
 iface eth0 inet dhcp
+
 
 allow-hotplug wlan0
 
+
 iface wlan0 inet static
+
 address 192.168.1.10.1
-netmask 255.255.255.0>
+
+netmask 255.255.255.0``
 
 ##Editing wireless SSID and password
 Set your wireless password and network SSID in the following file (just look through it until you see the appropriate line
