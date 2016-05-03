@@ -6,41 +6,43 @@ Whilst it is reversible - use it at your own risk and if you don't require inter
 One you have completed this you will need to bring your laptop to your RPi's wireless and then will be able to ssh into it as normal once you have found its new IP.
 ## Installing appropriate software
 Firstly run:
+
 `sudo apt-get install isc-dhcp-server`
 
 ##Configure DHCP server
 Now we have to edit the DHCP (the algorithm that assigns IP addresses) configuration. Run:
+
 `sudo nano /etc/dhcp/dhpcd.conf`
 
 If this commands yields an empty window - it means you haven't installed the software above.
 One you have successfully got into this file, scroll down until you find (should be on line 13):
 
-`option domain-name "example.org";
-
-option domain-name-servers ns1.example.org, ns2.example.org;'
+`option domain-name "example.org";`
+`option domain-name-servers ns1.example.org, ns2.example.org;`
 
 and comment both lines out by placing a # at the beginning of the line.
 Then remove the hash from the line (about line 21):
+
 `#authoritative`
 
 Finally add the following to the bottom of the file
 
-`subnet 192.168.10.0 netmask 255.255.255.0 {
- range 192.168.10.10 192.168.10.20;
- option broadcast-address 192.168.10.255;
- option routers 192.168.10.1;
- default-lease-time 600;
- max-lease-time 7200;
- option domain-name "local-network";
- option domain-name-servers 8.8.8.8, 8.8.4.4;
-}`
+`subnet 192.168.10.0 netmask 255.255.255.0 {`
+ `range 192.168.10.10 192.168.10.20;`
+ `option broadcast-address 192.168.10.255;`
+ `option routers 192.168.10.1;`
+ `default-lease-time 600;`
+ `max-lease-time 7200;`
+ `option domain-name "local-network";`
+ `option domain-name-servers 8.8.8.8, 8.8.4.4;`
+`}`
 
 ##Setting network interfaces for RPi to assign IPs to
 
 `sudo nano /etc/default/isc-dhcp-server`
 
-`sudo ifdown wlan0
-sudo nano /etc/network/interfaces`
+`sudo ifdown wlan0`
+`sudo nano /etc/network/interfaces`
 
 Update the following line to read:
 
@@ -52,7 +54,7 @@ Update the following line to read:
 
 ##Running your wifi access point
 
-`sudo service isc-dhcp-server start
-sudo service hostapd start`
+`sudo service isc-dhcp-server start`
+`sudo service hostapd start`
 
 Full instructions can be found here: [RPi as wireless router](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/)
