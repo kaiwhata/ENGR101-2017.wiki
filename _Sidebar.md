@@ -1,6 +1,8 @@
 #Core
 [Analog sensors and getting data from them](https://github.com/kaiwhata/ENGR101-2016/wiki/Analog-sensors-and-getting-data-from-them)
 
+[Automatically running programs at boot](https://github.com/kaiwhata/ENGR101-2016/wiki/Automatically-running-programs-at-boot)
+
 [Basic C programs](https://github.com/kaiwhata/ENGR101-2016/wiki/Basic-C-programs)
 
 [Compiling and Running C programs](https://github.com/kaiwhata/ENGR101-2016/wiki/Compiling-and-Running-C-programs)
