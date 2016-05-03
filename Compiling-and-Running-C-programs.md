@@ -18,6 +18,9 @@ For this to work a copy of LibE101.so must be in `/usr/lib/`. You can use the `g
 
 For the command above the **-L** option specifies the location of the library and the **-l** option specifies the library name. The **-Wall** option can be added to show all warnings during compilation.
 
+###Including math functions
+If you want to include math functions like powers and trigonometric functions into your program you must include the `#include math.h` line at the top of you program with the other library imports and must change your `gcc` command (or your `makefile`) to include the `-lm` flag. (`-lm` stands for *link math libraries*) 
+
 ##Using a makefile
 Amazingly we don't like typing the commands above - there are lot of finnicky things that are easy to get wrong. So we (being the lovely people we are) have made it so that to run your code on the RPis you can also just type `make` into the command line (when in the same directory as the input.cpp file) and it will run the above command for you.
 For this to work you will need a **makefile** which you can find [here](http://github.com/kaiwhata/ENGR101-2016/blob/master/makefile). Simply download it to the same directory as your input.cpp file before running your make command.
