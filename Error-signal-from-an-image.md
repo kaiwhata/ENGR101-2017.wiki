@@ -3,13 +3,13 @@
 ##General Error Signals
 We spoke about error signals in lecture but generally they can be thought of as *a measurement of how far away a system is from a set point*. This requires a *target*, a *sensor*, and an element for calculating the error (the difference between the current sensor value and the target value). Diagramatically this can be shown as:
 
-generalclosedloop.png
+[[https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/generalclosedloop.png]]
 
 ##Converting an Image to an Error signal
 
 The camera on our AVC bot should return an image something like the one below, a white vertical line on a black background that we can get using the `take_picture()` method described in the wiki.
 
-line.jpg
+[[https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/line.jpg]]
 
 ###Getting black and white colours from pixels
 
