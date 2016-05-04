@@ -37,6 +37,8 @@
 
 [Digital sensors and getting data from them](https://github.com/kaiwhata/ENGR101-2016/wiki/Digital-sensors-and-getting-data-from-them)
 
+[Emulating the RPi](https://github.com/kaiwhata/ENGR101-2016/wiki/Emulating-the-RPi)
+
 [PWM (Pulse Width Modulation)](https://github.com/kaiwhata/ENGR101-2016/wiki/PWM-(Pulse-Width-Modulation))
 
 [RPi as wireless hotspot](https://github.com/kaiwhata/ENGR101-2016/wiki/RPi-as-wireless-hotspot)
