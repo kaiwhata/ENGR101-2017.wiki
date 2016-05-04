@@ -29,7 +29,7 @@ int main (){
    send_to_server("Hello server");
    //receives message from the connected server
    char message[24];
-   receive_from_server(message); //this is buggy - why is the ampersand there? 
+   receive_from_server(message); //this may be buggy!
    printf("%s", message);
 
 return 0;}
