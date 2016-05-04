@@ -7,7 +7,7 @@
 
 [Compiling and Running C programs](https://github.com/kaiwhata/ENGR101-2016/wiki/Compiling-and-Running-C-programs)
 
-[error signal from an Image](https://github.com/kaiwhata/ENGR101-2016/wiki/Error-signal-from-an-image)
+[Error signal from an Image](https://github.com/kaiwhata/ENGR101-2016/wiki/Error-signal-from-an-image)
 
 [Example AVC README](https://github.com/kaiwhata/ENGR101-2016/wiki/Example-AVC-README)
 
