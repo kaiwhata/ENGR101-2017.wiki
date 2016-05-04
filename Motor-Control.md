@@ -10,6 +10,8 @@ You can also set any of the GPIO pins to specific values (i.e. if your motors wo
 
 `gpio write 20 0` - turns pin 20 off
 
+or
+
 `gpio write 21 1` - turns pin 21 on
 
 ##Example Usage
