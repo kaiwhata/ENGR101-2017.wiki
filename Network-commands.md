@@ -28,8 +28,9 @@ int main (){
    //sends a message to the connected server
    send_to_server("Hello server");
    //receives message from the connected server
-   int message;
-   message = receive_from_server("my-password"); //this line looks buggy, is it right?
+   char message[24];
+   receive_from_server(message);
+   printf("%s", message);
 
 return 0;}
 ```
