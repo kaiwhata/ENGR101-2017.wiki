@@ -36,6 +36,7 @@ Unfortunately your signals from the pixels will be very noisy (as the black isn'
 
 ###Summing across the image
 If you add the values of all these pixels together their sum will give you and indicator of whether the white line appears in the image or not. However we also want positional information about the line. If, instead of just computing the sum, we instead compute the sum of the pixels 'whiteness' multiplied by its position across the image, this will not only indicate the presence of the line but also show how far across the image it is. For example:
+
 `int sum = 0;`
 
 
