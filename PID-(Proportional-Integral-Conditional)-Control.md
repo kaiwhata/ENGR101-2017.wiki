@@ -13,11 +13,14 @@ PID describes a particular way of constructing your Controller (in the diagram a
 
 ##PID Controller Diagram
 
+[[https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/PID.png]]
+
+
 
 An excellent summary video on PID can be found [here](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
-##Implementing Proportional
+##Implementing a Proportional response
 
-##Implementing Derivative
+##Implementing a Derivative response
 
-##Implementing Integral (probably not necessary for the AVC)
+##Implementing an Integral response (probably not necessary for the AVC)
