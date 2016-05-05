@@ -13,6 +13,8 @@ PID describes a particular way of constructing your Controller (in the diagram a
 
 ##PID Controller Diagram
 
+You can see an example of a PID controller
+
 [[https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/PID.png]]
 
 
