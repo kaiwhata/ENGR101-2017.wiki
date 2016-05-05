@@ -73,9 +73,10 @@ However for an error signal we must set a target value. This is the correspondin
 
 `printf("Signal is: %d", sum )`
 
-
 The output will be an error signal with a negative number indicating the white line is to one side and a positive number indicating the opposite.
+
+**Elf to include programatic image explanation here.**
 
 ##Extending your algorithm
 
-the next steps to improve you algorithms might be to either implement PID control or to calculate error signals from multiple points in the image and compare them.
+The next steps to improve you algorithms might be to either implement PID control or to calculate error signals from multiple points in the image and compare them.
