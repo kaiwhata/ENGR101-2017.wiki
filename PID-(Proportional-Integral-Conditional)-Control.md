@@ -13,11 +13,11 @@ PID describes a particular way of constructing your Controller (in the diagram a
 
 ##PID Controller Diagram
 
-You can see an example of a PID controller
+You can see an example of a PID controller in the diagram below.
 
 [[https://github.com/kaiwhata/ENGR101-2016/blob/master/wiki-images/PID.png]]
 
-
+In summary the PID controller takes the error signal and does three operations with it - proportionality, differentiation and integration. This gives the controller the ability to respond to not only the current error value, but the rate of change of the error signal (time derivative of the error) and the net error (time integral of the error) the system has experienced. The strength of each of these behaviours are controlled by three proportionality constants: *kp*, *kd* and *ki* respectively, which can be adjusted to alter the behaviour of the system (discussed in more detail below). The three signals are summed together ti give a total output which is used to control the response of the system. For your AVC you will likely only need to use the proportional and derivative responses (so you can assume your *ki* = 0).
 
 An excellent summary video on PID can be found [here](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
