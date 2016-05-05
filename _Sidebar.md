@@ -30,7 +30,7 @@
 
 [Digital pin control with the Rpi](https://github.com/kaiwhata/ENGR101-2016/wiki/Digital-pin-control-with-the-Rpi)
 
-[PID Control](https://github.com/kaiwhata/ENGR101-2016/wiki/PID-(Proportional-Integral-Conditional)-Control)
+[PID Control](https://github.com/kaiwhata/ENGR101-2016/wiki/PID-(Proportional-Integral-Derivative)-Control)
 
 [Network commands](https://github.com/kaiwhata/ENGR101-2016/wiki/Network-commands)
 
