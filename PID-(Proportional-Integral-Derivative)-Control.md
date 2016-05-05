@@ -24,7 +24,7 @@ An excellent summary video on PID can be found [here](https://www.youtube.com/wa
 ##Implementing a Proportional response
 **WARNING:** This is example code to illustrate the concept of PID. It will not work by copy pasting. You will need to integrate it into your own AVC code.
 
-Implementing the proportional part of your PID is very simple - you simple need to include your proportionality constant *kp* in a similar way to as shown below. Now the `sum` output will depend on not only your error signal but your value of kp.
+Implementing the proportional part of your PID is very simple - you simple need to include your proportionality constant *kp* in a similar way to as shown below. Now the `proportional_signal` output will depend on not only your error signal but your value of kp.
 
 `int current_error = 0;`
 
