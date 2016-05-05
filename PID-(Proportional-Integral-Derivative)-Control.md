@@ -26,26 +26,98 @@ An excellent summary video on PID can be found [here](https://www.youtube.com/wa
 
 Implementing the proportional part of your PID is very simple - you simple need to include your proportionality constant *kp* in a similar way to as shown below. Now the `sum` output will depend on not only your error signal but your value of kp.
 
-`int sum = 0;`
+`int current_error = 0;`
 
 `int kp = 0.5;`
 
-`int proportional_error;`
+`int proportional_signal;`
+
+`for (i=0, i<320, i++){`
+
+`error = (i-160)*get_pixel(i, 120, 3);`
+
+`current_error = current_error + error;`
+
+`}`
+
+`proportional_signal = error*kp;`
+
+`printf("Proportional signal is: %d", proportional_signal );`
+
+`set_motor(1, (proportional_signal/(160*1*kp))*255);`
+
+Before using the code above make sure you understand what the *kp* does and why the `/(160*1*kp))*255` conversion is necessary in the `set_motor();` command. **Hint:** What is the maximum value our `proportional_signal` can be?
+
+##Implementing a Derivative response
+
+The derivative response provides a signal that indicated how rapidly the current error is changing and in what direction.
+
+To calculate the derivative, or rate of change of the error signal, all we do is look at the difference between the current and previous errors and divide by the time interval between the two. In the example below I have set the time interval between the two to be approximately 0.1 seconds, however you may wish to measure how long your current error computation takes to be more accurate.
+
+`int previous_error = 0;`
+
+`int current_error = 0;`
+
+`int kd = 5.0;`
+
+`int derivative_signal;`
 
 `for (i=0, i<320, i++){`
 
 `error = (i-160)*get_pixel(i, 120, 3); `
 
-`proportional_error = error*kp;`
-
-`sum = sum + proportional_error` 
+`current_error = current_error + error;` 
 
 `}`
 
-`printf("Signal is: %d", sum )`
+`Sleep(0,100000)`
 
-`set_motor(1, sum/1000*255);`
+`derivative_signal = (current_error-previous_error/0.1)*kd;`
 
-##Implementing a Derivative response
+`previous_error = current_error;`
+
+`printf("Derivative signal is: %d", derivative_signal );`
+
+`set_motor(1, derivative_signal);`
 
 ##Implementing an Integral response (probably not necessary for the AVC)
+
+The integral response is simply calculated by multiplying to total error experienced so far by a constant *ki* as shown below.
+
+`int total_error = 0;`
+
+`int current_error = 0;`
+
+`int ki = 0.001;`
+
+`int integral_signal;`
+
+`for (i=0, i<320, i++){`
+
+`error = (i-160)*get_pixel(i, 120, 3); `
+
+`current_error = current_error + error;` 
+
+`}`
+
+`Sleep(0,100000)`
+
+`total_error = total_error+current_error;`
+
+`integral_signal = total_error*ki;`
+
+`printf("Integral signal is: %d", integral_signal );`
+
+`set_motor(1, integral_signal);`
+
+**Hint:** Why have I left the Sleep() command in here from the derivative calculation? How I might better calculate the integral value.
+
+##Putting everything together
+
+As shown in the diagram earlier your final output signal should be the sum of the proportional, derivative and integral signals. This can simply be implemented as:
+
+`final_signal = proportional_signal + derivative_signal + integral_signal;`
+
+You can build if statements based on how this signal changes over time. You will need to investigate which signals correspond to which observations with the camera to make your way through the challenge.
+
+Remember that all the examples given above use an error signal from a single, horizontal line of pixels taken across the image. It is entirely possible to take multiple horizontal lines (or vertical lines) and compare error signals from different parts of the image to inform different behaviour.
