@@ -39,10 +39,11 @@ If you add the values of all these pixels together their sum will give you and i
 
 `int sum = 0;`
 
+`int value;'
 
 `for (i=0, i<320, i++){`
 
-`int value = i*get_pixel(i, 120, 3);`
+`value = i*get_pixel(i, 120, 3);`
 
 `sum = sum + value` 
 
@@ -59,10 +60,11 @@ However for an error signal we must set a target value. This is the correspondin
 
 `int sum = 0;`
 
+`int value;`
 
 `for (i=0, i<320, i++){`
 
-`int value = (i-160)*get_pixel(i, 120, 3);`
+`value = (i-160)*get_pixel(i, 120, 3);`
 
 `sum = sum + value` 
 
