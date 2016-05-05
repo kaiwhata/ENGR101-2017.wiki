@@ -39,7 +39,7 @@ If you add the values of all these pixels together their sum will give you and i
 
 `int sum = 0;`
 
-`int value;'
+`int value;`
 
 `for (i=0, i<320, i++){`
 
