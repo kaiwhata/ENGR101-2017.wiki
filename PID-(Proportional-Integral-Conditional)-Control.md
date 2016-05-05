@@ -22,6 +22,26 @@ In summary the PID controller takes the error signal and does three operations w
 An excellent summary video on PID can be found [here](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
 ##Implementing a Proportional response
+**WARNING:** This is example code to illustrate the concept of PID. It will not work by copy pasting. You will need to integrate it into your own AVC code.
+
+`int sum = 0;`
+
+`int kp = 0.5;`
+
+`int proportional_error;`
+
+`for (i=0, i<320, i++){`
+
+`error = (i-160)*get_pixel(i, 120, 3); `
+
+`proportional_error = error*kp;`
+
+`sum = sum + proportional_error` 
+
+`}`
+
+
+`printf("Signal is: %d", sum )`
 
 ##Implementing a Derivative response
 
