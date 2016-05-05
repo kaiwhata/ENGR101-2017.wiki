@@ -17,17 +17,17 @@ Say I wanted to know every pixel's 'whiteness' across a horizontal line at the c
 
 Starting from the left-most pixel (p1) I can get a value for each pixel across the entire image by:
 
-`char p0 = get_pixel(120, 0, 3)`
+`char p0 = get_pixel(0, 120, 3)`
 
-`char p1 = get_pixel(120, 1, 3)`
+`char p1 = get_pixel(1, 120, 3)`
 
-`char p2 = get_pixel(120, 2, 3)`
+`char p2 = get_pixel(2, 120, 3)`
 
 `...`
 
-`char p159 = get_pixel(120, 159, 3)`
+`char p159 = get_pixel(159, 120, 3)`
 
-`char p160 = get_pixel(120, 160, 3)`  
+`char p160 = get_pixel(160, 120, 3)`  
 
 However this is obviously not a very efficient way of using your core (as it requires declaring 160 different variables. A `for` loop could be a good way of summarising this.
 
@@ -40,9 +40,9 @@ If you add the values of all these pixels together their sum will give you and i
 `int sum = 0;`
 
 
-`for (i=0, i<160, i++){`
+`for (i=0, i<320, i++){`
 
-`int value = i*get_pixel(120, i, 3);`
+`int value = i*get_pixel(i, 120, 3);`
 
 `sum = sum + value` 
 
@@ -55,7 +55,24 @@ This will produce a low number when the line is on the left or not present and t
 
 ###Computing out error
 
-However for an error signal we must set a target value. This is the corresponding value from the above image when the line is directly in the centre of the image. Simply calculate (or measure) what the signal will be then and subtract it from your signal above. The output of that subtraction will be an error signal with a negative number indicating the white line is to one side and a positive number indicating the opposite.
+However for an error signal we must set a target value. This is the corresponding value from the above image when the line is directly in the centre of the image. An example of how to achieve this is given below. Can you explain why it works?
+
+`int sum = 0;`
+
+
+`for (i=0, i<320, i++){`
+
+`int value = (i-160)*get_pixel(i, 120, 3);`
+
+`sum = sum + value` 
+
+`}`
+
+
+`printf("Signal is: %d", sum )`
+
+
+The output will be an error signal with a negative number indicating the white line is to one side and a positive number indicating the opposite.
 
 ##Extending your algorithm
 
