@@ -43,6 +43,8 @@
 
 [Emulating the RPi](https://github.com/kaiwhata/ENGR101-2016/wiki/Emulating-the-RPi)
 
+[Killing processes on Unix](https://github.com/kaiwhata/ENGR101-2016/wiki/Killing-processes-on-Unix)
+
 [PWM (Pulse Width Modulation)](https://github.com/kaiwhata/ENGR101-2016/wiki/PWM-(Pulse-Width-Modulation))
 
 [RPi as wireless hotspot](https://github.com/kaiwhata/ENGR101-2016/wiki/RPi-as-wireless-hotspot)
