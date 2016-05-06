@@ -4,6 +4,9 @@ CAD or computer aided design allows us to use computer to generate 3D structures
 
 For reasons of simplicity we suggest using FreeCAD (linked below) to develop your objects if you prefer 3D manipulation as a way of creation. If, instead, you prefer using code to generate objects we suggest playing with OpenSCAD, a programming language for physical objects. Whatever you use, to produce files that a 3D printer can print the file must be output in **.stl** format. Then you can transfer the file to the 3D printer computers using a USB stick.
 
+##[Arthur's CAD Camera mount files](https://github.com/arthurroberts/RPIShield_parts)
+Arthur's CAD Camera mount files [here](https://github.com/arthurroberts/RPIShield_parts)
+
 ##[FreeCAD](http://www.freecadweb.org/)
 Introductory tutorial [here](http://www.freecadweb.org/wiki/index.php?title=Basic_modeling_tutorial)
 
