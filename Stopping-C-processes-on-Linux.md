@@ -1,4 +1,4 @@
-#Killing processes in linux
+#Stopping specific C processes in linux
 
 To kill a specific process in linux first you must determine the process id `pid`. In C you can get your program to print out it's pid by:
 
