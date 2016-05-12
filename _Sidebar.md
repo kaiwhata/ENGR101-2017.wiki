@@ -45,7 +45,7 @@
 
 [Emulating the RPi](https://github.com/kaiwhata/ENGR101-2016/wiki/Emulating-the-RPi)
 
-[Killing processes on Unix](https://github.com/kaiwhata/ENGR101-2016/wiki/Killing-processes-on-Unix)
+[Stopping C processes on Linux](https://github.com/kaiwhata/ENGR101-2016/wiki/Stopping-C-processes-on-Linux)
 
 [PWM (Pulse Width Modulation)](https://github.com/kaiwhata/ENGR101-2016/wiki/PWM-(Pulse-Width-Modulation))
 
