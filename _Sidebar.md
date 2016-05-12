@@ -34,6 +34,8 @@
 
 [Network commands](https://github.com/kaiwhata/ENGR101-2016/wiki/Network-commands)
 
+[Timing with C](https://github.com/kaiwhata/ENGR101-2016/wiki/Timing-with-C)
+
 [Wireless control of the RPi (SSH)](https://github.com/kaiwhata/ENGR101-2016/wiki/Wireless-control-of-the-RPi-(SSH))
 
 #Challenge
