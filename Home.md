@@ -1,4 +1,4 @@
-#Welcome to the ENGR101-2016 wiki!
+# Welcome to the ENGR101-2017 wiki!
 
 This is where we will post useful tutorials, algorithms, hints and code snippets to help you with your AVC project.
 
