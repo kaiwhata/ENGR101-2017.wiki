@@ -1,4 +1,4 @@
-#Automatically running programs at boot
+# Automatically running programs at boot
 
 There are multiple ways to cause programs to run at boot.
 ## `/etc/rc.local`
@@ -22,4 +22,4 @@ On linux systems there is also a program called `cron` which allows you to sched
 To do this simply type `sudo crontab -e` (this allows you to edit the cron table), navigate to the bottom and add a line like this one (assuming your file has the same name and location as the example above).
 `@reboot /home/pi/ENGR101/rpidrive`.
 
-You will need to ensure your file has executable permissions for this one so, from the same directory as your executable file type `sudo chmod +x rpidrive`.
+You will need to ensure your file has executable permissions for this one so, from the same directory as your executable file type `sudo chmod +x rpidrive`. 
