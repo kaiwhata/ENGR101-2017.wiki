@@ -12,7 +12,7 @@
 int main(){
 	//This sets up the RPi hardware and ensures 
 	//everything is working correctly
-	InitHardware();
+	init();
 	//We declare an integer variable to store the ADC data
 	int adc_reading;
 	//Reads from Analog Pin 0 (A0) 
