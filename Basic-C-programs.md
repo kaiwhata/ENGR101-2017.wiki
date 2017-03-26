@@ -1,6 +1,6 @@
-#Basic C Programs
+# Basic C Programs
 
-##Minimum C Program
+## Minimum C Program
 
 ```C
 # include <stdio.h>
@@ -11,7 +11,7 @@ int main(){
 }
 ```
 
-##Declaring Variables
+## Declaring Variables
 
 ```C
 # include <stdio.h>
@@ -21,7 +21,7 @@ int main(){
    return 0;
 }
 ```
-##Conditional Statements
+## Conditional Statements
 ```C
 # include <stdio.h>
 int main(){
@@ -36,7 +36,7 @@ int main(){
    return 0;
 }
 ```
-##For Loops
+## For Loops
 ```C
 # include <stdio.h>
 int main(){
@@ -46,7 +46,7 @@ int main(){
    return 0;
 }
 ```
-##While Loops
+## While Loops
 ```C
 # include <stdio.h>
 int main(){
@@ -56,7 +56,7 @@ int main(){
    return 0;
 }
 ```
-##User input
+## User input
 ```C
 #include <stdio.h>
 int main( ) {
