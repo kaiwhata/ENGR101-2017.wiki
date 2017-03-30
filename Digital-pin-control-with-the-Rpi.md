@@ -10,7 +10,7 @@
 
 **direct=1** sets channel as an input (1 looks like i which is short for input). 
 
-##Example Usage
+## Example Usage
 ```C
 # include <stdio.h>
 # include <time.h>
