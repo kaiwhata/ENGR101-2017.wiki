@@ -27,10 +27,10 @@ int main (){
    // Sets the motor connected to pin 1 to rotate
    // in one direction at MAX speed .
    set_motor(1, 255);
-   Sleep (0 ,500000);
+   sleep1(0 ,500000);
    // Sets the motor connected to pin 1 to rotate
    // in the opposite direction at 50 % speed .
    set_motor(2, -127);
-   Sleep(0 ,500000);
+   sleep1(0 ,500000);
 return 0;}
 ```
