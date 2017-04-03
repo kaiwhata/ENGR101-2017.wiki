@@ -28,9 +28,12 @@ int main (){
    // in one direction at MAX speed .
    set_motor(1, 255);
    sleep1(0 ,500000);
-   // Sets the motor connected to pin 1 to rotate
-   // in the opposite direction at 50 % speed .
+   //Sets the motor connected to pin 2 to rotate 
+   //in the opposite direction at 50 % speed.
    set_motor(2, -127);
-   sleep1(0 ,500000);
+   sleep1(0,500000);
+   //stops motors
+   stop(1);
+   stop(2);
 return 0;}
 ```
