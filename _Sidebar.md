@@ -3,7 +3,7 @@
 
 [Automatically running programs at boot](https://github.com/kaiwhata/ENGR101-2017/wiki/Automatically-running-programs-at-boot)
 
-[Basic C programs](https://github.com/kaiwhata/ENGR101-2017/wiki/Basic-C-programs)
+[Basic C++ programs and methods](https://github.com/kaiwhata/ENGR101-2017/wiki/Basic-C++-programs-and-methods)
 
 [Compiling and Running C programs](https://github.com/kaiwhata/ENGR101-2017/wiki/Compiling-and-Running-C-programs)
 
