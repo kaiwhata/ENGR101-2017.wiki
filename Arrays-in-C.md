@@ -1,4 +1,4 @@
-#Using arrays with C
+# Using arrays with C
 
 ```C
 #include <stdio.h>
