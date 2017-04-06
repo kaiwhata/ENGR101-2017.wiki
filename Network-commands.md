@@ -1,15 +1,15 @@
-#Connecting to a server and receiving server messages with RPi
+# Connecting to a server and receiving server messages with RPi
 
-##connect_to_server()
+## connect_to_server()
 `int connect_to_server( char server_addr[15],int port)`
 
-##send_to_server()
+## send_to_server()
 `int send_to_server(char message[24])`
 
-##receive_from_server()
+## receive_from_server()
 `int receive_from_server(char message[24])`
 
-##Example usage
+## Example usage
 ```C
 # include <stdio.h>
 # include <time.h>
