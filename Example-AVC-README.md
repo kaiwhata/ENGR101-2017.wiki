@@ -4,7 +4,7 @@ This is a snapshot of a project taken part way through Week 2. The team has asse
 
 A picture of our robot design is shown here: robot.jpg. 
 
-###Week 1 Checklist
+### Week 1 Checklist
 - [x] Bonnie: Arrange team meetings 
 - [x] Bonnie: Check all have signed plan 
 - [x] Bonnie: Assist with chassis design
@@ -16,7 +16,7 @@ A picture of our robot design is shown here: robot.jpg.
 - [ ] Leo: Develop prototype chassis
 - [ ] Leo: Implement sensor averaging
 
-####Week 1 Review (24th Apil 2016)
+#### Week 1 Review (24th Apil 2016)
 * Everyone other than Leo did all their assigned tasks this week.
 * We have set goals for next week ([Week 2 Checklist](#week-2-checklist))
 * Bonnie will help Leo to catchup
@@ -25,7 +25,7 @@ A picture of our robot design is shown here: robot.jpg.
 * Leo, Bonnie and Darren were at the lab this week.
 * Everyone has signed the AVC plan, we're working on the Background section of the progress report now. We have decided not to share them within the group.
 
-###Week 2 Checklist
+### Week 2 Checklist
 - [ ] Bonnie: Arrange team digital meeting 
 - [ ] Bonnie: Check team member progress
 - [ ] Bonnie: Plan for following week (setup checklist)
@@ -34,10 +34,10 @@ A picture of our robot design is shown here: robot.jpg.
 - [ ] Tyler: Update github with progress from last meeting
 - [ ] Leo: Finalise chassis design
 
-###Week 3 Checklist (work in progress - Bonnie)
+### Week 3 Checklist (work in progress - Bonnie)
 
 
-###AVC Project Timetable
+### AVC Project Timetable
 Overall project plan
 
 | Week  | Team Objective(s)  | Items Due | Conflicting Committments | Tasks |
@@ -48,7 +48,7 @@ Overall project plan
 | ...     | ... | ... | ... | ... |
 | 9   | Submit final reports | Final report due | Exams | |
 
-###Weekly Progress Checklist
+### Weekly Progress Checklist
 - [ ] How has each team member performed against their goal set last week?
 - [ ] Have you set a goal for each team member for this/next week?
 - [ ] Has the team discussed which tasks are the most important or urgent?
