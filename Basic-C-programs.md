@@ -71,3 +71,21 @@ int main( ) {
    return 0;
 }
 ```
+## Declaring new methods
+```C
+# include <stdio.h>
+
+//this declares the method
+void printname;
+
+int main(){
+   //this calls the method
+   printname();
+   return 0; 
+}
+
+//the following defines what the new method does
+void printname(){
+   printf("Hello Barry")
+   }
+```
