@@ -1,9 +1,9 @@
 # Proportional, Integral, Derivative (PID) Control
 
-##Getting an error signal
+## Getting an error signal
 Before attempting this you will need your camera to be producing an error signal similar to the one described in the [Error signal from an image wiki page](https://github.com/kaiwhata/ENGR101-2016/wiki/Error-signal-from-an-image).
 
-##PID Basics
+## PID Basics
 
 Recall from our discussion of error signals that we talk about them generally like this:
 
@@ -11,7 +11,7 @@ Recall from our discussion of error signals that we talk about them generally li
 
 PID describes a particular way of constructing your Controller (in the diagram above) so it responds to changes in the error signal in specific ways. Previously we have talked about the behaviour of the system being controlled using `conditional` statements based on the current error. Whilst this works, there is a better way - namely PID.
 
-##PID Controller Diagram
+## PID Controller Diagram
 
 You can see an example of a PID controller in the diagram below.
 
@@ -21,7 +21,7 @@ In summary the PID controller takes the error signal and does three operations w
 
 An excellent summary video on PID can be found [here](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
-##Implementing a Proportional response
+## Implementing a Proportional response
 **WARNING:** This is example code to illustrate the concept of PID. It will not work by copy pasting. You will need to integrate it into your own AVC code.
 
 Implementing the proportional part of your PID is very simple - you simple need to include your proportionality constant *kp* in a similar way to as shown below. Now the `proportional_signal` output will depend on not only your error signal but your value of kp.
@@ -48,7 +48,7 @@ Implementing the proportional part of your PID is very simple - you simple need 
 
 Before using the code above make sure you understand what the *kp* does and why the `/(160*1*kp))*255` conversion is necessary in the `set_motor();` command. **Hint:** What is the maximum value our `proportional_signal` can be?
 
-##Implementing a Derivative response
+## Implementing a Derivative response
 
 The derivative response provides a signal that indicated how rapidly the current error is changing and in what direction.
 
@@ -80,7 +80,7 @@ To calculate the derivative, or rate of change of the error signal, all we do is
 
 `set_motor(1, derivative_signal);`
 
-##Implementing an Integral response (probably not necessary for the AVC)
+## Implementing an Integral response (probably not necessary for the AVC)
 
 The integral response is simply calculated by multiplying to total error experienced so far by a constant *ki* as shown below.
 
@@ -112,7 +112,7 @@ The integral response is simply calculated by multiplying to total error experie
 
 **Hint:** Why have I left the Sleep() command in here from the derivative calculation? How I might better calculate the integral value.
 
-##Putting everything together
+## Putting everything together
 
 As shown in the diagram earlier your final output signal should be the sum of the proportional, derivative and integral signals. This can simply be implemented as:
 
