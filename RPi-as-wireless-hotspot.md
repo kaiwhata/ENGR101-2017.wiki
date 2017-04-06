@@ -9,7 +9,7 @@ Firstly run:
 
 `sudo apt-get install isc-dhcp-server`
 
-##Configure DHCP server
+## Configure DHCP server
 Now we have to edit the DHCP (the algorithm that assigns IP addresses) configuration. Run:
 
 `sudo nano /etc/dhcp/dhpcd.conf`
@@ -46,7 +46,7 @@ Finally add the following to the bottom of the file
 
 `}`
 
-##Setting network interfaces for RPi to assign IPs to
+## Setting network interfaces for RPi to assign IPs to
 
 Edit the following file
 
@@ -56,11 +56,11 @@ And update the following line to read:
 
 `INTERFACES="wlan0"`
 
-##Turn off the RPi wireless
+## Turn off the RPi wireless
 
 `sudo ifdown wlan0`
 
-##Edit the RPi network interfaces
+## Edit the RPi network interfaces
 
 Open the RPi network interfaces config file:
 
@@ -93,17 +93,17 @@ and ensure the rest of the file reads:
 
 ``netmask 255.255.255.0``
 
-##Editing wireless SSID and password
+## Editing wireless SSID and password
 Set your wireless password and network SSID in the following file (just look through it until you see the appropriate line
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-##Running your wifi access point
+## Running your wifi access point
 Finally, run the following two commands and you should be able to connect to your RPi wirelessly using the SSID and password you set above.
 
 `sudo service isc-dhcp-server start`
 
 `sudo service hostapd start`
 
-##References
+## References
 Full detailed instructions can be found here: [RPi as wireless router](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/)
