@@ -1,16 +1,16 @@
-#Reading data from digital sensors
+# Reading data from digital sensors
 
-##Input or Output select
+## Input or Output select
 `int select_IO(int chan, int direct)` - selects if digital pin is used as input or output. There are 8 input/output digital channels on PCB labelled **D0, D1, ... D7**. 
 
 **direct=0** sets channel as an output (0 looks like O which is short for output). 
 
 **direct=1** sets channel as an input (1 looks like i which is short for input). 
 
-##read_digital()
+## read_digital()
 `int read_digital(int chan)` - if digital channel is in input mode returns voltage level applied to the channel: 0 if 0 V is applied; 1 if 5 V is applied.
 
-##Example usage
+## Example usage
 ```C
 #include <stdio.h>
 #include <time.h>
