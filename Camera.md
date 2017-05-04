@@ -10,7 +10,7 @@ Library software uses camera with fixed resolution 320x240 pixels.
 `int take_picture()` - reads current image from the camera. Stores the image in memory.
 
 ## get_pixel()
-`char get_pixel(int row,int col,int color )` - returns colour value for the pixel. If **colour** equals 0 then red component is returned; 1 - green component; 2 - blue component. Value of colour components are char type (0-255). If **colour** equals 3 then "whiteness" (proper term is luminosity) of the pixel is returned: $(red+green+blue)/3$. You can recall that when all three colour components equal 0 then pixel is perfect black. If all components equal 255 the pixel is perfect white.
+`char get_pixel(int col, int row, int color )` - returns colour value for the pixel. If **colour** equals 0 then red component is returned; 1 - green component; 2 - blue component. Value of colour components are char type (0-255). If **colour** equals 3 then "whiteness" (proper term is luminosity) of the pixel is returned: `(red+green+blue)/3`. You can recall that when all three colour components equal 0 then pixel is perfect black. If all components equal 255 the pixel is perfect white.
 
 **Note:** Lightning conditions are not perfect neither are colours you are working with. Some experimenting is needed to create robust algorithm which can distinguish colours.
 
