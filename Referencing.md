@@ -12,8 +12,8 @@ For example: `earlier data showed similar results [1].`
 Should be accompanied by the following entry in the bibliography
 
 ## Book
-* Author, initials. (year). *Italicised Book Title*. Publication city, Publication Country: Publisher name.
-[1] Smith, J. D. (2009). *Research ethics in New Zealand: A student guide*. Wellington, New Zealand: Rata Press.
+1 *Italicised Name of Manual/Handbook*, x ed., Abbrev. Name of Co., City of Co., Abbrev. State, year, pp. xx-xx. 
+1 *Transmission Systems for Communications*, 3rd ed., Western Electric Co., Winston-Salem, NC, 1985, pp. 44–60. .
 
 ## Journal Article
 Journal articles make excellent references as they represent peer-reviewed scientific literature. Unlike websites or technical reports, peer-reviewed articles have been vetted for quality (that said not all journals do this!)
