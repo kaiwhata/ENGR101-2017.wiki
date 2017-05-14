@@ -12,15 +12,13 @@ For example: `earlier data showed similar results [1].`
 Should be accompanied by the following entry in the bibliography
 
 ## Book
-1. J. K. Author, “Title of chapter in the book,” in *Italiscised Title of Published Book*, xth ed. City of Publisher, Country if not
-USA: Abbrev. of Publisher, year, ch. x, sec. x, pp. xxx–xxx.  
-2. B. Klaus and P. Horn, Robot Vision. Cambridge, MA: MIT Press, 1986. 
+1. J. K. Author, “Title of chapter in the book,” in *Italicised Title of Published Book*, xth ed. City of Publisher, Country if not USA: Abbrev. of Publisher, year, ch. x, sec. x, pp. xxx–xxx.  
+2. B. Klaus and P. Horn, *Robot Vision*. Cambridge, MA: MIT Press, 1986. 
 
 ## Journal Article
 Journal articles make excellent references as they represent peer-reviewed scientific literature. Unlike websites or technical reports, peer-reviewed articles have been vetted for quality (that said not all journals do this!)
 
-1. J. K. Author, “Title of paper,” in Unabbreviated Name of Conf., City of Conf., Abbrev. State (if given), year, pp.
-xxx-xxx. 
+1. J. K. Author, “Title of paper,” in Unabbreviated Name of Conf., City of Conf., Abbrev. State (if given), year, pp. xxx-xxx. 
 2. Smith, J. D. (2009). Māori voices: Approaches to bilingual research. *Journal of Academic Methodologies*, 38(3), 17–28.
 3. Curtis, M. J. (2002). Experimental design, *Journal of Engineering*, 12(4), 45-48.
 
@@ -33,5 +31,5 @@ Technical reports or datasheets are examples of 'grey literature'. Explicit conv
 ## Website
 Be cautious when referencing websites. If referencing software try to reference the manufacturer's website documentation. For hardware try instead to reference the component datasheet.
 
-* Author, initials. (year). *Italicised Article Title*, Retrieved from url-location
-* Smith, J. D. (2009). *Kindergartens and childcare centres in New Zealand*. Retrieved from http://www.example.com/thepage.htm
+1. J. K. Author. (year, month day). *Italicised Title* (edition) [Type of medium]. Available: http://www.(URL) 
+2. J. Jones. (1991, May 10). *Networks (2nd ed.)* [Online]. Available: http://www.atm.com 
