@@ -12,15 +12,17 @@ For example: `earlier data showed similar results [1].`
 Should be accompanied by the following entry in the bibliography
 
 ## Book
- 1 *Italicised Name of Manual/Handbook*, x ed., Abbrev. Name of Co., City of Co., Abbrev. State, year, pp. xx-xx. 
- 2 *Transmission Systems for Communications*, 3rd ed., Western Electric Co., Winston-Salem, NC, 1985, pp. 44–60. .
+1. J. K. Author, “Title of chapter in the book,” in *Italiscised Title of Published Book*, xth ed. City of Publisher, Country if not
+USA: Abbrev. of Publisher, year, ch. x, sec. x, pp. xxx–xxx.  
+2. B. Klaus and P. Horn, Robot Vision. Cambridge, MA: MIT Press, 1986. 
 
 ## Journal Article
 Journal articles make excellent references as they represent peer-reviewed scientific literature. Unlike websites or technical reports, peer-reviewed articles have been vetted for quality (that said not all journals do this!)
 
-* Author, initials. (year). Article Title. *Italicised Journal Name*, volume(issue), start page-end page.
-[2] Smith, J. D. (2009). Māori voices: Approaches to bilingual research. *Journal of Academic Methodologies*, 38(3), 17–28.
-[3] Curtis, M. J. (2002). Experimental design, *Journal of Engineering*, 12(4), 45-48.
+1. J. K. Author, “Title of paper,” in Unabbreviated Name of Conf., City of Conf., Abbrev. State (if given), year, pp.
+xxx-xxx. 
+2. Smith, J. D. (2009). Māori voices: Approaches to bilingual research. *Journal of Academic Methodologies*, 38(3), 17–28.
+3. Curtis, M. J. (2002). Experimental design, *Journal of Engineering*, 12(4), 45-48.
 
 ## Technical Datasheet
 Technical reports or datasheets are examples of 'grey literature'. Explicit conventions are listed in detail [here](http://owll.massey.ac.nz/referencing/referencing-other-material-in-apa.php#grey-literature) but in general datasheets are referenced as:
