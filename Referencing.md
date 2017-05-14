@@ -1,21 +1,21 @@
 # Referencing
 
-You will be expected to references your courses in your AVC report and the convention for Engineering reports is to use APA referencing style. There are links to additional APA referencing style guides [here](http://libguides.victoria.ac.nz/c.php?g=191240&p=1263543#s-lg-box-3821805). We also include several example references in the 'References' section of the AVC report template.
+You will be expected to references your courses in your AVC report and the convention for Engineering reports is to use IEEE referencing style. There are links to IEEE referencing style guides (https://www.ieee.org/documents/ieeecitationref.pdf)[here]. We also include several example references in the 'References' section of the AVC report template.
 
 We expect you to use a combination of both in-text references and a bibliography of references at the end of your report. Your bibliography should be in alphabetical order, ordered by last name. Below are examples of both for the most common references sources for the AVC.
 
 ## In-text reference
 To cite one of your references explicitly in the body of your report you should use: (Author surname, year).
 
-For example: `earlier data showed similar results (Smith, 2009).`
+For example: `earlier data showed similar results [1].`
 
-Alternatively you can cite the author by name then only the year is required.
+Alternatively you can cite the author by name.
 
-For example: `According to Smith (2009) the best source of ...`
+For example: `According to Smith [2] the best source of ...`
 
 ## Book
 * Author, initials. (year). *Italicised Book Title*. Publication city, Publication Country: Publisher name.
-* Smith, J. D. (2009). *Research ethics in New Zealand: A student guide*. Wellington, New Zealand: Rata Press.
+[1] Smith, J. D. (2009). *Research ethics in New Zealand: A student guide*. Wellington, New Zealand: Rata Press.
 
 ## Journal Article
 Journal articles make excellent references as they represent peer-reviewed scientific literature. Unlike websites or technical reports, peer-reviewed articles have been vetted for quality (that said not all journals do this!)
