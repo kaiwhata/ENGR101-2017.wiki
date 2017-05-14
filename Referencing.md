@@ -1,6 +1,6 @@
 # Referencing
 
-You will be expected to references your courses in your AVC report and the convention for Engineering reports is to use IEEE referencing style. There are links to IEEE referencing style guides [here](http://www.ijssst.info/info/IEEE-Citation-StyleGuide.pdf). We also include several example references in the 'References' section of the AVC report template.
+You will be expected to references your courses in your AVC report and the convention for Engineering reports is to use IEEE referencing style - explained [here](https://ieee-dataport.org/sites/default/files/analysis/27/IEEE%20Citation%20Guidelines.pdf). There are additional IEEE referencing style guides [here](http://www.ijssst.info/info/IEEE-Citation-StyleGuide.pdf). We also include several example references in the 'References' section of the AVC report template.
 
 We expect you to use a combination of both in-text references and a bibliography of references at the end of your report. Your bibliography should be in alphabetical order, ordered by last name. Below are examples of both for the most common references sources for the AVC.
 
