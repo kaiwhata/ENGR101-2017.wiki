@@ -5,13 +5,11 @@ You will be expected to references your courses in your AVC report and the conve
 We expect you to use a combination of both in-text references and a bibliography of references at the end of your report. Your bibliography should be in alphabetical order, ordered by last name. Below are examples of both for the most common references sources for the AVC.
 
 ## In-text reference
-To cite one of your references explicitly in the body of your report you should use: (Author surname, year).
+To cite one of your references explicitly in the body of your report you should use the number of the reference in your bibliography. Bibliography should be ordered by the order in which references are used in the report.
 
 For example: `earlier data showed similar results [1].`
 
-Alternatively you can cite the author by name.
-
-For example: `According to Smith [2] the best source of ...`
+Should be accompanied by the following entry in the bibliography
 
 ## Book
 * Author, initials. (year). *Italicised Book Title*. Publication city, Publication Country: Publisher name.
@@ -21,8 +19,8 @@ For example: `According to Smith [2] the best source of ...`
 Journal articles make excellent references as they represent peer-reviewed scientific literature. Unlike websites or technical reports, peer-reviewed articles have been vetted for quality (that said not all journals do this!)
 
 * Author, initials. (year). Article Title. *Italicised Journal Name*, volume(issue), start page-end page.
-* Smith, J. D. (2009). Māori voices: Approaches to bilingual research. *Journal of Academic Methodologies*, 38(3), 17–28.
-* Curtis, M. J. (2002). Experimental design, *Journal of Engineering*, 12(4), 45-48.
+[2] Smith, J. D. (2009). Māori voices: Approaches to bilingual research. *Journal of Academic Methodologies*, 38(3), 17–28.
+[3] Curtis, M. J. (2002). Experimental design, *Journal of Engineering*, 12(4), 45-48.
 
 ## Technical Datasheet
 Technical reports or datasheets are examples of 'grey literature'. Explicit conventions are listed in detail [here](http://owll.massey.ac.nz/referencing/referencing-other-material-in-apa.php#grey-literature) but in general datasheets are referenced as:
