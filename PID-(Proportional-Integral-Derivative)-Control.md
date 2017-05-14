@@ -58,7 +58,7 @@ To calculate the derivative, or rate of change of the error signal, all we do is
 
 `int current_error = 0;`
 
-`int kd = 5.0;`
+`int kd = 0.2;`
 
 `int derivative_signal;`
 
@@ -70,9 +70,9 @@ To calculate the derivative, or rate of change of the error signal, all we do is
 
 `}`
 
-`Sleep(0,100000)`
+`sleep1(0,100000)`
 
-`derivative_signal = (current_error-previous_error/0.1)*kd;`
+`derivative_signal = (current_error-previous_error)*kd;`
 
 `previous_error = current_error;`
 
@@ -100,7 +100,7 @@ The integral response is simply calculated by multiplying to total error experie
 
 `}`
 
-`Sleep(0,100000)`
+`sleep1(0,100000)`
 
 `total_error = total_error+current_error;`
 
@@ -110,7 +110,7 @@ The integral response is simply calculated by multiplying to total error experie
 
 `set_motor(1, integral_signal);`
 
-**Hint:** Why have I left the Sleep() command in here from the derivative calculation? How I might better calculate the integral value.
+**Hint:** Why have I left the sleep1() command in here from the derivative calculation? How I might better calculate the integral value.
 
 ## Putting everything together
 
