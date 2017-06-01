@@ -32,6 +32,8 @@ Implementing the proportional part of your PID is very simple - you simple need 
 
 `int proportional_signal;`
 
+`int i, error;`
+
 `for (i=0, i<320, i++){`
 
 `error = (i-160)*get_pixel(i, 120, 3);`
@@ -62,6 +64,8 @@ To calculate the derivative, or rate of change of the error signal, all we do is
 
 `int derivative_signal;`
 
+`int i, error;`
+
 `for (i=0, i<320, i++){`
 
 `error = (i-160)*get_pixel(i, 120, 3); `
@@ -91,6 +95,8 @@ The integral response is simply calculated by multiplying to total error experie
 `int ki = 0.001;`
 
 `int integral_signal;`
+
+`int i, error;`
 
 `for (i=0, i<320, i++){`
 
